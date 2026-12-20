@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.11.4
+scikit-learn==1.9.1
+pyreadstat==1.3.6
+tabpfn==9.2.0
+torch==2.5.1
+matplotlib
+tqdm
+imbalanced-learn==0.14.2
+sklearn-compat==0.1.6

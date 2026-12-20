@@ -1,0 +1,9 @@
+# Protocol for independent evaluation
+
+This is a proposed protocol written after inspection of the five waves. No wave in that panel qualifies as an untouched confirmatory test.
+
+1. Before accessing any new outcomes, register the sampling frame, the locked code version, the income definition in constant 2018 BDT, the available interview count, a missing-data policy and the eligible population. Document differences in questionnaires. Do not tune the model or threshold on the new wave.
+2. Obtain harmonised outcomes in a new wave or independent panel. Keep outcomes with a separate evaluator until predictions and the sampling plan have been timestamped. For a full-frame validation, score every observed household. For a sampled validation, retain known nonzero inclusion probabilities and adjust for response before computing estimates.
+3. For the primary screening contrast, allocate 20% of the frame (rounded up), with 20/182 of those places rounded to the nearest integer reserved for a simple random audit outside the TabPFN-v2 priority list. Compare expected cases detected with uniform selection at equal cost. Treat larger audit fractions as secondary. Report the difference in cases found per 100 reviews, recall, uncertainty in missed counts, refusal rates and subgroup coverage. Do not use an audit of this size to certify low omission rates.
+4. Compare raw and nonnegative land forecasts with zero and training-median benchmarks. Record MAE and ties on the same households. Report a separate equally weighted four-outcome score. Keep all extreme errors.
+5. Resample survey clusters for population uncertainty and repeat sampling within replicates for design variation. Report nonresponse sensitivity and any deviations. Require evidence of acceptable coverage, precision and field costs against predeclared local thresholds before use. Never infer programme eligibility directly from these scores.
